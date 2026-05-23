@@ -1,0 +1,125 @@
+<!-- LUNA QUISPE YAMIL DYLAN -->
+ 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simuladores Matemáticos</title>
+
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Simuladores Matemáticos Interactivos</h1>
+    </header>
+
+    <main class="container">
+
+        <!-- EJERCICIO 1 -->
+
+        <section class="card">
+            <h2>Transferencia de Calor</h2>
+
+            <div class="formula">
+                T = Ts + (T0 - Ts) × e<sup>-k × t</sup>
+            </div>
+
+            <form id="heatForm">
+
+                <div class="input-group">
+                    <label for="t0">Temperatura Inicial (T0)</label>
+                    <input type="number" id="t0" value="120" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="ts">Temperatura del Entorno (Ts)</label>
+                    <input type="number" id="ts" value="38" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="k">Constante (k)</label>
+                    <input type="number" step="0.01" id="k" value="0.45" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="time">Tiempo en Horas (t)</label>
+                    <input type="number" step="0.01" id="time" value="3" required>
+                </div>
+
+                <button type="button" onclick="calcularTemperatura()">
+                    Calcular Temperatura
+                </button>
+
+            </form>
+
+            <div class="result-box">
+                <h3>Resultado:</h3>
+                <p id="resultadoTemperatura">Esperando cálculo...</p>
+            </div>
+        </section>
+
+        <!-- EJERCICIO 2 -->
+
+        <section class="card">
+            <h2>Calculador de Combinaciones</h2>
+
+            <div class="formula">
+                C(n,r) = n! / (r! × (n-r)!)
+            </div>
+
+            <form id="combinationForm">
+
+                <h3>Grupo 1</h3>
+
+                <div class="input-group">
+                    <label for="n1">n1</label>
+                    <input type="number" id="n1" value="59" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="r1">r1</label>
+                    <input type="number" id="r1" value="5" required>
+                </div>
+
+                <h3>Grupo 2</h3>
+
+                <div class="input-group">
+                    <label for="n2">n2</label>
+                    <input type="number" id="n2" value="35" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="r2">r2</label>
+                    <input type="number" id="r2" value="1" required>
+                </div>
+
+                <button type="button" onclick="calcularCombinaciones()">
+                    Calcular Combinaciones
+                </button>
+
+            </form>
+
+            <div class="result-box">
+                <h3>Total de Combinaciones:</h3>
+                <p id="resultadoCombinaciones">
+                    Esperando cálculo...
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Proyecto Web Matemático - JavaScript DOM</p>
+    </footer>
+
+    <script src="/script.js"></script>
+
+</body>
+</html>
+
+
+
