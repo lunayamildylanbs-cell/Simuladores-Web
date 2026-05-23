@@ -21,5 +21,5 @@ C(n,r) = n! / (r!(n-r)!)
 - JavaScript
 
 ## Autor
-
+LUNA QUISPE YAMIL DYLAN
 Proyecto desarrollado para el desafío técnico de programación web.
